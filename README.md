@@ -27,7 +27,7 @@ Version 0.15.0 adds expiring block rules, confirmed block transfers for signed u
 
 ## Screenshots
 
-NetGreen 0.17.17 with the English interface and demo traffic.
+NetGreen 0.17.18 with the English interface and demo traffic.
 
 ### Traffic monitor
 
