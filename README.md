@@ -29,11 +29,11 @@ Version 0.15.0 adds expiring block rules, confirmed block transfers for signed u
 
 ## Screenshots
 
-NetGreen 0.17.18 with the English interface and demo traffic.
+NetGreen 0.17.22 with the English interface and demo traffic.
 
 ### Traffic monitor
 
-![Download and upload speeds over five minutes in the Indigo theme](screenshots/traffic.png)
+![Download and upload speeds over five minutes in the Midnight theme](screenshots/traffic.png)
 
 ### Protection
 
@@ -43,10 +43,14 @@ NetGreen 0.17.18 with the English interface and demo traffic.
 
 ![Monthly download and upload totals with a breakdown by application](screenshots/reports.png)
 
+### Appearance settings
+
+![Light theme settings with the green Save button](screenshots/appearance.png)
+
 ### About
 
 ![About page with the author, donation button, update controls and privacy policy](screenshots/about.png)
 
 ### Tray notification
 
-![First connection notification shown while NetGreen is in the tray](screenshots/tray-notification.png)
+![App monitoring notification for a changed executable](screenshots/tray-notification.png)
