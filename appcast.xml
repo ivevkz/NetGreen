@@ -1,33 +1,12 @@
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<!-- sparkle-sign-warning:
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
--->
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>NetGreen for macOS</title>
         <link>https://github.com/ivevkz/NetGreen</link>
         <description>Stable NetGreen updates for macOS.</description>
-        <item>
-            <title>0.17.14</title>
-            <pubDate>Fri, 04 Dec 2026 16:52:53 +0500</pubDate>
-            <link>https://github.com/ivevkz/NetGreen/releases/tag/macos-v0.17.14-build50</link>
-            <sparkle:version>50</sparkle:version>
-            <sparkle:shortVersionString>0.17.14</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/ivevkz/NetGreen/releases/download/macos-v0.17.14-build50/NetGreen-macos-v0.17.14-build50.zip" length="13734750" type="application/octet-stream" sparkle:edSignature="ySOZw8sVEvqrA1VkNnIdm6oUJ0wASN0yF6SdocTvvXs7r0VW3HELiwMu77VyMcP74SjLs8B2zjvf4GNewWQXCQ=="/>
-        </item>
-        <item>
-            <title>0.17.14</title>
-            <pubDate>Fri, 04 Dec 2026 09:54:28 +0500</pubDate>
-            <link>https://github.com/ivevkz/NetGreen/releases/tag/macos-v0.17.14-build49</link>
-            <sparkle:version>49</sparkle:version>
-            <sparkle:shortVersionString>0.17.14</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/ivevkz/NetGreen/releases/download/macos-v0.17.14-build49/NetGreen-macos-v0.17.14-build49.zip" length="13733685" type="application/octet-stream" sparkle:edSignature="sTBFXYkqXfNuhYrBReLvXULuprpfGqH+yDsZLjD2JyGhd73Uw1CMcRuFmp1Yuz6I7gLXLSA5JnudRPuzgIE+AA=="/>
-        </item>
     </channel>
-</rss>
-<!-- sparkle-signatures:
-edSignature: zRrJ9BM1HqX07pDBWayV7Nqxf2cOs8lchIjPTX6+2wA+FMiIt/f05RTt4KGHAL8EUntWjbxGhqKFeVB5jgNtBQ==
-length: 2053
+</rss><!-- sparkle-signatures:
+edSignature: 0YVnWKHaMqPEaESPznySl9r0BXZzXqMOsU5i8VqoSTHcoDxBP9WYm9DgCYDIXDJfe/1wixPxl5agsrAByIHJBQ==
+length: 582
 -->
