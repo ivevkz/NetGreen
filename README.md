@@ -1,67 +1,125 @@
-# NetGreen
+<h1 align="center"><img src="netgreen.png" width="48" height="48" alt="" align="absmiddle"> NetGreen</h1>
 
-<img src="netgreen.png" alt="NetGreen" width="64" height="64">
+<p align="center">
+  <strong>Сетевой монитор для Windows</strong><br>
+  Следите за расходом трафика по приложениям и сайтам. Управляйте подключениями программ.
+</p>
 
-Бесплатный сетевой монитор для Windows x64. Показывает трафик каждой программы, ведёт месячные отчёты и позволяет управлять входящими и исходящими соединениями через брандмауэр Windows.
+<p align="center">
+  <a href="https://github.com/ivevkz/NetGreen/releases/latest/download/NetGreen-Setup-x64.exe"><strong>Скачать для Windows x64</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/ivevkz/NetGreen/releases/latest">Что нового</a> &nbsp; · &nbsp;
+  <a href="GUIDE.md">Руководство</a> &nbsp; · &nbsp;
+  <a href="#english">English</a> &nbsp; · &nbsp;
+  <a href="#other-languages">Ещё 7 языков</a>
+</p>
 
-**[Скачать NetGreen для Windows x64](https://github.com/ivevkz/NetGreen/releases/latest/download/NetGreen-Setup-x64.exe)** · [Все выпуски](https://github.com/ivevkz/NetGreen/releases)
+![Монитор трафика NetGreen в тёмной теме «Стекло». Слева объёмы по приложениям, справа скорость за пять минут](screenshots/ru/hero.png)
 
-[English](#english) · [Другие языки](#other-languages) · [Скриншоты](#screenshots)
+<p align="center"><sub>NetGreen 0.17.28 · Демонстрационные данные · <a href="#screenshots">Все скриншоты</a></sub></p>
 
-## Основные функции
+## Как найти причину скачка трафика
 
-- **Монитор трафика** показывает скорость приёма и отдачи в реальном времени и объём за выбранный период. Доступны фильтры по приложениям, сводка по хостам, типам трафика и странам, карта хостов и экспорт таблиц в CSV.
-- **Защита** управляет входящими и исходящими правилами приложений в брандмауэре Windows. Можно сохранять профили, задавать временные блокировки и проверять файлы через Microsoft Defender.
-- **Журнал сети и уведомления** сообщают о первом сетевом подключении программы, изменении исполняемого файла, потере и восстановлении интернет-связи. Записи можно искать, фильтровать по дате и открывать с отметок на графике.
-- **Отчёты и тарифный план** показывают скачанный и отданный трафик по месяцам, за всё время и по приложениям. Можно открыть сводку за день или неделю, задать лимит и выбрать порог предупреждения.
-- **Сканирование сети** показывает устройства в локальной сети, их IP- и MAC-адреса и сетевые интерфейсы. Можно искать устройства и включить автосканирование выбранной сети.
-- **Сетевые сеансы и диагностика** помогают записать трафик приложений и обрывы связи за нужный период. Тест скорости измеряет задержку, приём и отдачу. В разделе ресурсов видны загрузка процессора и GPU, использование памяти и активность диска.
-- **Работа в трее** сохраняет учёт трафика при закрытом окне. Из меню значка можно открыть мини-график, сменить режим экономии и перейти к настройкам. Цветовая тема и элементы интерфейса настраиваются отдельно.
-- **Резервная копия** сохраняет настройки и правила приложений в ZIP. По желанию в неё можно включить историю трафика, журнал и сетевые сеансы.
+Выделите мышью участок графика и нажмите **Подробнее**. NetGreen покажет программы, которые передавали данные в этот момент. Синяя стрелка **↓** обозначает приём, розовая **↑** — отдачу. Через **Фильтр** можно оставить на графике одно приложение.
 
-## Языки интерфейса
+## Трафик сайтов
 
-Русский, английский, испанский, немецкий, французский, итальянский, португальский (Бразилия), японский и китайский (упрощённый).
+Если больше всего трафика у браузера, откройте **Отчёты → Трафик сайтов**. Выберите браузер и нажмите **Открыть Chrome Web Store**. Установите **NetGreen Browser Traffic**, включите учёт в меню расширения и разрешите доступ к сайтам. Поддерживаются Google Chrome, Microsoft Edge и Яндекс Браузер.
 
-Выберите язык при первом запуске или в разделе **Настройки → Общие → Язык интерфейса**.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ru/sites-dark.png">
+  <img src="screenshots/ru/sites.png" alt="Отчёт по сайтам. Выбран YouTube, справа показаны серверы видео, изображений и других ресурсов">
+</picture>
+
+Слева видны приём, отдача и число запросов. Справа — хосты выбранного сайта. Их трафик уже входит в итог слева. Например, объём видео с `googlevideo.com` не нужно прибавлять к YouTube второй раз.
+
+Расширение оценивает объём по данным, доступным браузеру. Windows отдельно измеряет общий трафик приложения, поэтому суммы могут различаться. История сайтов хранится на компьютере в зашифрованном виде за последние 30 дней.
+
+[Как подключить браузер и проверить учёт](GUIDE.md#sites) · [Что обрабатывает расширение](PRIVACY-BROWSER-TRAFFIC.md)
+
+## Возможности
+
+| Раздел | Что можно сделать |
+| --- | --- |
+| Монитор трафика | Сравнить скорость приёма и отдачи, отфильтровать приложения, открыть сводку по хостам, типам трафика и странам, карту или экспорт CSV. |
+| Отчёты | Выбрать месяц или всё время, увидеть расход по программам. Для сайтов выбрать сегодня, 7 или 30 дней, один браузер или все сразу. |
+| Тарифный план | Задать лимит, начало расчётного периода, подключение и порог предупреждения. |
+| Защита | Управлять входящими и исходящими правилами брандмауэра Windows, сохранять профили, временно блокировать соединения и проверять файлы через Microsoft Defender. |
+| Журнал сети | Найти первое подключение программы, изменение исполняемого файла или обрыв связи. Доступны поиск, календарь и переход от отметки на графике. |
+| Локальная сеть | Посмотреть устройства, IP- и MAC-адреса, включить автоматическое сканирование выбранной сети. |
+| Диагностика | Записать сетевой сеанс, измерить скорость и задержку, посмотреть нагрузку на процессор, память, диск и видеокарту. |
+| Трей и внешний вид | Открыть мини-график, выбрать режим экономии, настроить тему, оттенок и прозрачность панелей. |
+| Резервная копия | Сохранить настройки и правила в ZIP. При желании добавить историю, журнал и сетевые сеансы. |
 
 ## Установка и обновления
 
-Для запуска нужна Windows x64: Windows 10 версии 2004 (сборка 19041) или новее, включая Windows 11. Начиная с версии 0.13.4 установщик содержит .NET 10 и Windows App Runtime 2. После скачивания установку можно выполнить без интернета. Начиная с версии 0.14.0 установщик регистрирует службу NetGreen Monitor. Она ведёт учёт трафика и применяет правила брандмауэра для пользователя, которому установили программу. Окно и автозагрузка работают без запроса UAC.
+**[Скачать NetGreen для Windows x64](https://github.com/ivevkz/NetGreen/releases/latest/download/NetGreen-Setup-x64.exe)** · [Все выпуски](https://github.com/ivevkz/NetGreen/releases)
 
-Закрытие окна сворачивает монитор в трей. Через правую кнопку на значке откройте **О программе**, чтобы узнать версию и проверить обновления вручную. NetGreen проверяет выпуски при запуске и каждые 30 минут. Если включено автообновление, NetGreen скачивает подписанный пакет, сообщает о готовности и перезапускается для установки. Windows может запросить подтверждение администратора.
+Подходит для Windows 10 версии 2004 (сборка 19041) и новее, включая Windows 11. В установщик входят .NET 10, Windows App Runtime 2 и служба NetGreen Monitor. После загрузки установка работает без интернета. Для общего учёта трафика расширение не требуется.
 
-В 0.15.0 в меню правила доступны временные блокировки. Если у программы сменился путь, NetGreen предлагает перенести постоянную блокировку после сверки подписей. В тарифном плане можно выбрать адаптер и порог раннего предупреждения. При удалении программы отдельно выбираются очистка правил и удаление пользовательской истории.
+Закрытие окна сворачивает NetGreen в трей. В разделе **О программе** можно проверить версию и настроить автообновление. Приложение проверяет выпуски при запуске и каждые 30 минут. При включённом автообновлении оно скачивает установщик, сверяет подпись обновления и предупреждает перед перезапуском. Windows может запросить подтверждение администратора.
 
-**Автор** · [ivevkz](https://github.com/ivevkz)  
-**Конфиденциальность** · [Русский](PRIVACY.md) · [English](PRIVACY.en.md)
+Язык выбирается при первом запуске или в **Настройки → Общие → Язык интерфейса**. Доступны русский, английский, испанский, немецкий, французский, итальянский, португальский (Бразилия), японский и китайский (упрощённый).
+
+## Screenshots
+
+На снимках показана версия 0.17.28 с демонстрационными данными. Нажмите на изображение, чтобы открыть его в полном размере.
+
+| Расход по месяцам и программам | Правила входящих и исходящих соединений |
+| :---: | :---: |
+| [![Отчёты по трафику](screenshots/ru/reports.png)](screenshots/ru/reports.png) | [![Защита](screenshots/ru/firewall.png)](screenshots/ru/firewall.png) |
+| **Настройки темы «Стекло»** | **Версия и автоматическое обновление** |
+| [![Оформление и прозрачность](screenshots/ru/appearance.png)](screenshots/ru/appearance.png) | [![О программе](screenshots/ru/about.png)](screenshots/ru/about.png) |
+
+[Монитор в светлой теме](screenshots/ru/light.png) · [Уведомление об изменении файла](screenshots/ru/tray-notification.png) · [Руководство со скриншотами](GUIDE.md)
 
 ## English
 
-NetGreen is a free Windows network monitor with per-app traffic graphs, usage reports and Windows Firewall controls.
+**[Download NetGreen for Windows x64](https://github.com/ivevkz/NetGreen/releases/latest/download/NetGreen-Setup-x64.exe)** · [Release notes](https://github.com/ivevkz/NetGreen/releases/latest)
+
+NetGreen is a free network monitor for Windows. Drag across a spike on the chart and open **View details** to see which apps were transferring data. Use **Filter** to follow a single app. Blue **↓** shows downloads and pink **↑** shows uploads.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/traffic.png">
+  <img src="screenshots/light.png" alt="NetGreen traffic monitor with a five-minute chart and per-app totals">
+</picture>
+
+### Website traffic
+
+1. In **Reports → Website traffic**, choose Google Chrome, Microsoft Edge or Yandex Browser. If the report is already visible, select **Connect extension**.
+2. Open the Chrome Web Store from NetGreen and install **NetGreen Browser Traffic**. Choose **Start measuring** in the extension menu and grant website access.
+3. Reload a page, then select its domain in the report. The hosts on the right are already included in the website total. Filter by browser or see all browsers together.
+
+The extension estimates usage from the request and media sizes available to the browser. Windows measures app traffic separately, so the totals can differ. NetGreen encrypts the last 30 days of site history on your computer. You can pause collection from the browser at any time.
+
+<details>
+<summary>Website report, firewall, monthly totals and settings · English screenshots</summary>
+
+![YouTube and its hosts in Website traffic](screenshots/sites.png)
+
+| Windows Firewall rules | Monthly usage by app |
+| :---: | :---: |
+| [![Protection](screenshots/firewall.png)](screenshots/firewall.png) | [![Reports](screenshots/reports.png)](screenshots/reports.png) |
+| **Glass theme settings** | **Automatic updates** |
+| [![Appearance](screenshots/appearance.png)](screenshots/appearance.png) | [![About](screenshots/about.png)](screenshots/about.png) |
+
+[File change notification](screenshots/tray-notification.png)
+
+</details>
 
 ### Features
 
-- **Traffic monitoring** shows live download and upload speeds and the totals for a selected time range. You can filter by application, review traffic by host, type or country, view the host map and export tables to CSV.
-- **Protection** manages inbound and outbound Windows Firewall rules for individual applications. You can save profiles, set temporary blocks and scan files with Microsoft Defender.
-- **Network journal and notifications** track first connections, executable file changes, and internet outages and reconnections. Search the journal, filter by date or open events from chart markers.
-- **Reports and data plan** show downloaded and uploaded totals by month, across all tracked time and by application. View daily and weekly summaries and set a data limit with an early warning threshold.
-- **Local network scanning** lists devices, IP and MAC addresses, and network interfaces. You can search for devices and schedule scans of the selected network.
-- **Network sessions and diagnostics** let you record per-app traffic and outages over a chosen period. The speed test measures latency, download and upload speed. Hardware Resources shows CPU, memory, disk and GPU activity.
-- **System tray** keeps traffic monitoring active when the main window is closed. Open the mini graph, switch energy-saving modes or visit Settings from the tray menu. Themes and display options are configurable.
-- **Backup** exports preferences and application rules to a ZIP archive. You can include traffic history, journal entries and network sessions.
-
-### Interface languages
-
-English, Russian, Spanish, German, French, Italian, Brazilian Portuguese, Japanese and Simplified Chinese.
-
-Choose a language on first launch or under **Settings → General → Display language**.
+- **Traffic and reports** show usage by app, host, traffic type and country. Compare months, open a daily or weekly summary, export CSV files or set a data plan warning.
+- **Protection and network journal** let you manage inbound and outbound firewall rules, set temporary blocks, check files with Microsoft Defender and review first connections, file changes and outages.
+- **Network tools** show local devices, record sessions, test speed and latency, and show CPU, memory, disk and GPU activity.
+- **System tray and settings** include a mini graph, energy saving, light and dark Glass themes and ZIP backups of settings, rules and optional history.
 
 ### Installation and updates
 
-[Download for Windows x64](https://github.com/ivevkz/NetGreen/releases/latest/download/NetGreen-Setup-x64.exe). Requires Windows 10 version 2004 (build 19041) or later, including Windows 11. Starting with 0.13.4, the installer bundles .NET 10 and Windows App Runtime 2 and works offline once downloaded. Since 0.14.0, Setup installs the NetGreen Monitor service for traffic accounting and firewall changes. The desktop app and sign-in shortcut run with normal user privileges. NetGreen checks for updates at startup and every 30 minutes. Use **About** from the tray to check manually or change the automatic update setting.
+Windows 10 version 2004 (build 19041) or later, including Windows 11, is required. Setup bundles .NET 10, Windows App Runtime 2 and the NetGreen Monitor service. The browser extension is optional.
 
-Version 0.15.0 adds expiring block rules, confirmed block transfers for signed updates, adapter-specific billing, early quota warnings and uninstall cleanup options.
+Closing the window keeps NetGreen in the tray. Open **About** to check for updates or enable automatic installation. NetGreen checks at startup and every 30 minutes, verifies the update and notifies you before restarting. Windows may ask for administrator approval.
+
+Choose a language at first launch or under **Settings → General → Display language**. NetGreen supports English, Russian, Spanish, German, French, Italian, Brazilian Portuguese, Japanese and Simplified Chinese.
 
 ## Other languages
 
@@ -74,6 +132,7 @@ NetGreen es un monitor de red gratuito para Windows. Elige el idioma al iniciar 
 - En **Protección** puedes gestionar las reglas de entrada y salida del Firewall de Windows, guardar perfiles y aplicar bloqueos temporales. El **registro de red** recoge las primeras conexiones, los cambios en archivos ejecutables y los cortes y restablecimientos de Internet.
 - Puedes **explorar la red local** para ver dispositivos y sus direcciones IP y MAC, grabar sesiones de red y medir la latencia y la velocidad de conexión. La vista de recursos muestra la actividad de la CPU, la memoria, el disco y la GPU.
 - La aplicación sigue midiendo el tráfico desde el **área de notificación**, donde puedes abrir el minigráfico. Puedes personalizar el tema y guardar la configuración, las reglas y, si lo deseas, el historial en una **copia de seguridad ZIP**.
+- En **Informes**, conecta la extensión opcional NetGreen Browser Traffic para ver las descargas, las subidas y las solicitudes de cada sitio. El historial de sitios se cifra y se conserva en el equipo durante 30 días.
 
 </details>
 
@@ -86,6 +145,7 @@ NetGreen ist ein kostenloser Netzwerkmonitor für Windows. Die Sprache lässt si
 - Im Bereich **Schutz** lassen sich Regeln der Windows-Firewall für eingehende und ausgehende Verbindungen verwalten, Profile speichern und Sperren befristen. Das **Netzwerkprotokoll** erfasst erste Verbindungen, Änderungen an ausführbaren Dateien sowie Internetausfälle und die Wiederherstellung der Verbindung.
 - Ein **Scan des lokalen Netzwerks** zeigt Geräte mit ihren IP- und MAC-Adressen. NetGreen kann Netzwerksitzungen aufzeichnen und Latenz sowie Verbindungsgeschwindigkeit messen. Die Ressourcenansicht zeigt die Aktivität von CPU, Arbeitsspeicher, Datenträger und GPU.
 - Die Überwachung läuft im **Infobereich** weiter. Über das Symbol lässt sich das Minidiagramm öffnen. Das Design ist anpassbar. Eine **ZIP-Sicherung** speichert Einstellungen, Regeln und auf Wunsch den Verlauf.
+- Mit der optionalen Erweiterung **NetGreen Browser Traffic** sehen Sie unter „Berichte“ die Downloads, Uploads und Anfragen pro Website. Der Verlauf bleibt 30 Tage lang verschlüsselt auf dem Computer.
 
 </details>
 
@@ -98,6 +158,7 @@ NetGreen est un moniteur réseau gratuit pour Windows. Choisissez la langue au p
 - La rubrique **Protection** permet de gérer les règles entrantes et sortantes du pare-feu Windows, d’enregistrer des profils et d’appliquer des blocages temporaires. Le **journal réseau** consigne les premières connexions, les changements de fichiers exécutables, ainsi que les coupures et les rétablissements de la connexion Internet.
 - L’**analyse du réseau local** affiche les appareils et leurs adresses IP et MAC. NetGreen peut enregistrer des sessions réseau et mesurer la latence et les débits. La vue des ressources affiche l’activité du processeur, de la mémoire, du disque et du GPU.
 - La surveillance continue dans la **zone de notification**, d’où vous pouvez ouvrir le mini-graphique. Le thème est personnalisable. La **sauvegarde ZIP** peut inclure les réglages, les règles et, au choix, l’historique.
+- Dans les **rapports**, connectez l’extension facultative NetGreen Browser Traffic pour consulter les volumes reçus et envoyés ainsi que le nombre de requêtes par site. L’historique des sites est chiffré et conservé sur l’ordinateur pendant 30 jours.
 
 </details>
 
@@ -110,6 +171,7 @@ NetGreen è un programma gratuito per monitorare la rete su Windows. Puoi scegli
 - In **Protezione** puoi gestire le regole in entrata e in uscita di Windows Firewall, salvare profili e applicare blocchi temporanei. Il **registro di rete** tiene traccia delle prime connessioni, delle modifiche ai file eseguibili e delle interruzioni e dei ripristini della connessione Internet.
 - La **scansione della rete locale** mostra i dispositivi e i relativi indirizzi IP e MAC. Puoi registrare sessioni di rete e misurare la latenza e la velocità della connessione. La schermata delle risorse mostra l’attività di CPU, memoria, disco e GPU.
 - Il monitoraggio continua nell’**area di notifica**, da cui puoi aprire il mini grafico. Puoi scegliere il tema e salvare impostazioni, regole e, se vuoi, la cronologia in un **backup ZIP**.
+- Nei **rapporti** puoi collegare l’estensione facoltativa NetGreen Browser Traffic per vedere i dati ricevuti e inviati e il numero di richieste per sito. La cronologia dei siti viene cifrata e conservata sul computer per 30 giorni.
 
 </details>
 
@@ -122,6 +184,7 @@ O NetGreen é um monitor de rede gratuito para Windows. Escolha o idioma na prim
 - Em **Proteção**, você pode gerenciar regras de entrada e saída do Firewall do Windows, salvar perfis e aplicar bloqueios temporários. O **registro de rede** acompanha primeiras conexões, alterações em arquivos executáveis, quedas e restabelecimentos da conexão à internet.
 - A **verificação da rede local** lista os dispositivos e seus endereços IP e MAC. Você pode gravar sessões de rede e medir a latência e a velocidade da conexão. A tela de recursos mostra a atividade da CPU, da memória, do disco e da GPU.
 - O monitoramento continua na **área de notificação**, onde você pode abrir o minigráfico. Personalize o tema e salve configurações, regras e, se quiser, o histórico em um **backup ZIP**.
+- Nos **relatórios**, conecte a extensão opcional NetGreen Browser Traffic para ver os volumes de download e upload e o número de solicitações por site. O histórico dos sites fica criptografado no computador por 30 dias.
 
 </details>
 
@@ -134,6 +197,7 @@ NetGreen は Windows 向けの無料ネットワークモニターです。表�
 - **保護**では Windows ファイアウォールの受信・送信規則を管理し、プロファイルを保存したり、一時的に通信をブロックしたりできます。**ネットワークログ**にはアプリの初回接続、実行ファイルの変更、インターネットの切断と復旧が記録されます。
 - **ローカルネットワークのスキャン**では、デバイスの IP アドレスや MAC アドレスを確認できます。ネットワークセッションの記録や、遅延と通信速度の測定も可能です。リソース画面には CPU、メモリ、ディスク、GPU の使用状況が表示されます。
 - ウィンドウを閉じても監視は続きます。**通知領域**からミニグラフを開けます。テーマを変更でき、設定や規則、必要に応じて履歴を **ZIP バックアップ**に保存できます。
+- **レポート**でオプションの拡張機能 NetGreen Browser Traffic を接続すると、サイト別のダウンロード量、アップロード量、リクエスト数を確認できます。サイトの履歴は暗号化され、パソコンに 30 日間保存されます。
 
 </details>
 
@@ -146,33 +210,10 @@ NetGreen 是一款免费的 Windows 网络监控工具。可在首次启动时�
 - 在**防护**中可以管理 Windows 防火墙的入站和出站规则、保存规则配置并设置临时阻止。**网络日志**记录应用首次联网、可执行文件变更，以及互联网连接中断和恢复。
 - **局域网扫描**列出设备及其 IP 地址和 MAC 地址。还可以记录网络会话，测试延迟和连接速度，并查看 CPU、内存、磁盘和 GPU 的使用情况。
 - 关闭主窗口后，程序会在**通知区域**继续监控流量，可从托盘菜单打开迷你图表。支持自定义主题，并将设置、规则及可选的历史记录保存到 **ZIP 备份**中。
+- 在**报告**中连接可选的 NetGreen Browser Traffic 扩展程序，即可查看每个网站的下载量、上传量和请求数。网站流量记录会加密保存在本机，保留 30 天。
 
 </details>
 
-## Screenshots
+---
 
-NetGreen 0.17.22 with the English interface and demo traffic.
-
-### Traffic monitor
-
-![Download and upload speeds over five minutes in the Midnight theme](screenshots/traffic.png)
-
-### Protection
-
-![Per-application incoming and outgoing firewall rules](screenshots/firewall.png)
-
-### Monthly reports
-
-![Monthly download and upload totals with a breakdown by application](screenshots/reports.png)
-
-### Appearance settings
-
-![Light theme settings with the green Save button](screenshots/appearance.png)
-
-### About
-
-![About page with the author, donation button, update controls and privacy policy](screenshots/about.png)
-
-### Tray notification
-
-![App monitoring notification for a changed executable](screenshots/tray-notification.png)
+[ivevkz](https://github.com/ivevkz) · [Поддержка / Support](https://github.com/ivevkz/NetGreen/issues) · [Конфиденциальность](PRIVACY.md) · [Privacy](PRIVACY.en.md) · [Browser extension privacy](PRIVACY-BROWSER-TRAFFIC.md)
