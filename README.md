@@ -15,7 +15,7 @@
 
 ![Монитор трафика NetGreen в тёмной теме «Стекло». Слева объёмы по приложениям, справа скорость за пять минут](screenshots/ru/hero.png)
 
-<p align="center"><sub>NetGreen 0.17.28 · Демонстрационные данные · <a href="#screenshots">Все скриншоты</a></sub></p>
+<p align="center"><sub>NetGreen 0.17.29 · Демонстрационные данные · <a href="#screenshots">Все скриншоты</a></sub></p>
 
 ## Как найти причину скачка трафика
 
@@ -31,6 +31,8 @@
 </picture>
 
 Слева видны приём, отдача и число запросов. Справа — хосты выбранного сайта. Их трафик уже входит в итог слева. Например, объём видео с `googlevideo.com` не нужно прибавлять к YouTube второй раз.
+
+После закрытия браузера [сохранённые данные остаются в отчёте](screenshots/ru/sites-history.png). Когда вы снова откроете браузер с включённым расширением, NetGreen возобновит учёт прямо на этой вкладке. Значок глобуса рядом с часами показывает, есть ли у компьютера доступ к интернету.
 
 Расширение оценивает объём по данным, доступным браузеру. Windows отдельно измеряет общий трафик приложения, поэтому суммы могут различаться. История сайтов хранится на компьютере в зашифрованном виде за последние 30 дней.
 
@@ -62,13 +64,15 @@
 
 ## Screenshots
 
-На снимках показана версия 0.17.28 с демонстрационными данными. Нажмите на изображение, чтобы открыть его в полном размере.
+На снимках показана версия 0.17.29 с демонстрационными данными. Нажмите на изображение, чтобы открыть его в полном размере.
 
 | Расход по месяцам и программам | Правила входящих и исходящих соединений |
 | :---: | :---: |
 | [![Отчёты по трафику](screenshots/ru/reports.png)](screenshots/ru/reports.png) | [![Защита](screenshots/ru/firewall.png)](screenshots/ru/firewall.png) |
 | **Настройки темы «Стекло»** | **Версия и автоматическое обновление** |
 | [![Оформление и прозрачность](screenshots/ru/appearance.png)](screenshots/ru/appearance.png) | [![О программе](screenshots/ru/about.png)](screenshots/ru/about.png) |
+| **Тёмное стекло** | **История при закрытом браузере** |
+| [![Тёмная тема с лавандовым оттенком](screenshots/ru/appearance-dark.png)](screenshots/ru/appearance-dark.png) | [![Сохранённый отчёт по сайтам](screenshots/ru/sites-history.png)](screenshots/ru/sites-history.png) |
 
 [Монитор в светлой теме](screenshots/ru/light.png) · [Уведомление об изменении файла](screenshots/ru/tray-notification.png) · [Руководство со скриншотами](GUIDE.md)
 
@@ -89,6 +93,8 @@ NetGreen is a free network monitor for Windows. Drag across a spike on the chart
 2. Open the Chrome Web Store from NetGreen and install **NetGreen Browser Traffic**. Choose **Start measuring** in the extension menu and grant website access.
 3. Reload a page, then select its domain in the report. The hosts on the right are already included in the website total. Filter by browser or see all browsers together.
 
+When you close your browser, [your saved report stays available](screenshots/sites-history.png). Reopen the browser with the extension enabled and the report resumes updating on the same tab. The globe next to the clock shows your computer’s internet connection status.
+
 The extension estimates usage from the request and media sizes available to the browser. Windows measures app traffic separately, so the totals can differ. NetGreen encrypts the last 30 days of site history on your computer. You can pause collection from the browser at any time.
 
 <details>
@@ -101,8 +107,10 @@ The extension estimates usage from the request and media sizes available to the 
 | [![Protection](screenshots/firewall.png)](screenshots/firewall.png) | [![Reports](screenshots/reports.png)](screenshots/reports.png) |
 | **Glass theme settings** | **Automatic updates** |
 | [![Appearance](screenshots/appearance.png)](screenshots/appearance.png) | [![About](screenshots/about.png)](screenshots/about.png) |
+| **Dark glass** | **Site history with the browser closed** |
+| [![Dark glass with a lavender tint](screenshots/appearance-dark.png)](screenshots/appearance-dark.png) | [![Saved website report](screenshots/sites-history.png)](screenshots/sites-history.png) |
 
-[File change notification](screenshots/tray-notification.png)
+[Save changes dialog](screenshots/confirm.png) · [File change notification](screenshots/tray-notification.png)
 
 </details>
 
