@@ -24,13 +24,15 @@ Traffic statistics do not store full page URLs, request contents, passwords or c
 
 ## External connections and sharing
 
+• Error reports. The Send error reports checkbox is selected by default. You can clear it before completing first-time setup. When reporting is enabled, the desktop app sends technical reports about interface, background task and monitoring failures to Sentry. The developer can see the time, exception type, component, NetGreen method names in the call stack, and the NetGreen and Windows versions. Reports omit exception messages, file paths, user and computer names, traffic history and connection addresses. Sentry sees the source IP address of the request and may add an approximate location based on it to the event. To stop reporting, clear the checkbox under Settings → About and save your settings. Backups do not transfer this choice.
+
 • Updates. Manual and automatic checks contact GitHub Releases. GitHub and its delivery network receive ordinary request information, including your IP address. You can disable automatic updates under About.
 
 • File checks. On request, NetGreen sends a file’s SHA-256 hash to VirusTotal and includes your key for API requests. NetGreen does not upload the file contents there. Windows encrypts the stored key for the current user. You can remove it in File checks. Microsoft Defender follows your Windows protection settings, including your cloud protection preferences.
 
 • Speed tests. Participating servers, such as Cloudflare or LibreSpeed endpoints, see your IP address and exchange test data with the app. Server suggestions use the Windows region.
 
-• Threat lists and device discovery. When enabled, NetGreen downloads the Feodo Tracker address list and compares connections locally. Device discovery sends requests to devices on the selected local network.
+• Threat lists and device discovery. When enabled, NetGreen downloads the Feodo Tracker address list and compares connections locally. Device discovery sends requests to devices on the selected local network. By default, NetGreen also sends echo requests to known devices on the same router, including while running in the tray. You can turn these checks off in Settings → Network scan.
 
 • Exports and remote viewing. You choose the destination for exported reports. If you enable snapshot sharing, the selected folder receives the computer name, graph, connections and recent events. Folder permissions control access to these files. You can also enable writing security events to the Windows event log.
 
