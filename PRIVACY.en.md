@@ -1,6 +1,6 @@
 # NetGreen Privacy Policy
 
-15 December 2026 · ivevkz
+25 December 2026 · ivevkz
 
 NetGreen is free and requires no account. Network activity history stays on your computer. NetGreen does not send it to the author or use advertising analytics.
 
@@ -11,6 +11,10 @@ NetGreen stores preferences, traffic history and reports in %LOCALAPPDATA%\NetSc
 The installed Windows service temporarily stores pending traffic measurements locally in a protected ServiceData folder under the installation directory. The desktop app imports them into the existing history and acknowledges receipt. The service keeps up to 24 hours or 64 MB of pending measurements, whichever limit is reached first.
 
 NetGreen stores publisher certificate fingerprints locally to suggest moving block rules after signed updates. Windows may contact certificate validation services during verification. Daily adapter and application byte counts are also stored locally.
+
+Network pulse uses timestamps, byte counts, app identity, IP address, protocol and port. The app holds up to 30 minutes of measurements in memory for the live chart. A paused snapshot may stay in memory longer. Detecting intervals does not require reading packet contents or sending probes.
+
+Network sessions store traffic totals per app, address and protocol, sample times and available names from the DNS cache. Idle reports record periods without input. NetGreen does not record key contents or mouse movements. Traffic profiles are computed locally. Saving a Wi-Fi map writes the plan and points to wifi-map.json. Resetting the map deletes this file.
 
 ## Website traffic
 
@@ -23,6 +27,10 @@ Site icons come from the browser's local cache or the tab itself. On YouTube the
 Traffic statistics do not store full page URLs, request contents, passwords or cookies. The extension queues measurements in browser session memory. NetGreen encrypts the last 30 calendar days of website traffic with AES-256-GCM and protects the key using the current Windows user account. You can pause measurement at any time in the extension menu.
 
 ## External connections and sharing
+
+• When you start a route check, NetGreen sends ICMP probes to the selected address. The optional public IP check contacts speed.cloudflare.com from the chosen local address.
+
+• Wi-Fi map. When you show the QR code, the installed service temporarily allows connections from the selected subnet to the map port in Windows Firewall. Devices with the link can retrieve the plan and current map points and submit measurements over unencrypted HTTP. Use a trusted network. NetGreen closes access and removes the temporary rule when you stop sharing, leave the tab or after 15 minutes.
 
 • Error reports. The Send error reports checkbox is selected by default. You can clear it before completing first-time setup. When reporting is enabled, the desktop app sends technical reports about interface, background task and monitoring failures to Sentry. The developer can see the time, exception type, component, NetGreen method names in the call stack, and the NetGreen and Windows versions. Reports omit exception messages, file paths, user and computer names, traffic history and connection addresses. Sentry sees the source IP address of the request and may add an approximate location based on it to the event. To stop reporting, clear the checkbox under Settings → About and save your settings. Backups do not transfer this choice.
 

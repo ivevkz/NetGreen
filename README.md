@@ -15,17 +15,23 @@
 
 <a id="screenshots"></a>
 
-[![Светлая тема NetGreen. Слева расход трафика по приложениям, справа график приёма и отдачи за пять минут](screenshots/light.png)](screenshots/light.png)
+[![Сетевой пульс в светлой теме. За десять минут программа обратилась к серверу 20 раз с интервалом 30 секунд](screenshots/light.png)](screenshots/light.png)
 
-<p align="center"><sub>Светлая тема · NetGreen 0.17.35 · Демонстрационные данные</sub></p>
+<p align="center"><sub>Светлая тема · NetGreen 0.17.36 · Демонстрационные данные</sub></p>
+
+## Какая программа выходит в сеть каждые 30 секунд?
+
+Откройте **Сетевой пульс** на боковой панели и включите **Только регулярные**. В первой строке на снимке видно 20 пиков за 10 минут. Выберите строку и наведите указатель на пик нижнего графика. Например, в 14:26:45 программа получила 30 КБ и отправила 6 КБ.
+
+Зелёная линия показывает повторяющиеся обмены. Один пик может объединять несколько запросов. [Как NetGreen определяет интервалы](GUIDE.md#pulse)
+
+[![Сетевой пульс в тёмной теме. Зелёные линии показывают регулярные обмены, внизу видны приём и отдача выбранной программы](screenshots/dark.png)](screenshots/dark.png)
+
+<p align="center"><sub>Тёмная тема · Те же десять минут · Демонстрационные данные</sub></p>
 
 ## Как найти причину скачка трафика
 
-Выделите мышью участок графика и нажмите **Подробнее**. NetGreen покажет программы, которые передавали данные в этот момент. Синяя стрелка **↓** обозначает приём, розовая **↑** — отдачу. Через **Фильтр** можно оставить на графике одно приложение.
-
-[![Тёмная тема NetGreen. Тот же график трафика за пять минут и список приложений](screenshots/dark.png)](screenshots/dark.png)
-
-<p align="center"><sub>Тёмная тема · Те же пять минут трафика</sub></p>
+В **Мониторе трафика** выделите мышью участок графика и нажмите **Подробнее**. NetGreen покажет программы, которые передавали данные в этот момент. Синяя стрелка **↓** обозначает приём, розовая **↑** — отдачу. Через **Фильтр** можно оставить на графике одно приложение.
 
 ## Трафик сайтов
 
@@ -49,7 +55,9 @@
 | Защита | Управлять входящими и исходящими правилами брандмауэра Windows, сохранять профили, временно блокировать соединения и проверять файлы через Microsoft Defender. |
 | Журнал сети | Найти первое подключение программы, изменение исполняемого файла или обрыв связи. Доступны поиск, календарь и переход от отметки на графике. |
 | Локальная сеть | Посмотреть устройства, IP- и MAC-адреса, включить автоматическое сканирование выбранной сети. |
-| Диагностика | Записать сетевой сеанс, измерить скорость и задержку. |
+| [Сетевой пульс](GUIDE.md#pulse) | Найти регулярные обращения к серверу, посмотреть интервал, протокол, порт и объём обмена. |
+| [Сетевые сеансы](GUIDE.md#sessions) | Записать активность по программам и адресам, сравнить маршруты и подключения VPN, составить карту Wi-Fi и проверить фоновый трафик. |
+| Диагностика | Измерить скорость и задержку. |
 | [Аппаратные ресурсы](GUIDE.md#hardware) | Посмотреть нагрузку на процессор, память, диски и видеокарту. В заголовках графиков видны имя ПК и характеристики оборудования. |
 | Трей и внешний вид | Открыть мини-график, выбрать режим экономии, настроить тему, оттенок и прозрачность панелей. |
 | Резервная копия | Сохранить настройки и правила в ZIP. При желании добавить историю, журнал и сетевые сеансы. |
@@ -70,7 +78,11 @@
 
 NetGreen is a free network monitor for Windows. Drag across a spike on the chart and open **View details** to see which apps were transferring data. Use **Filter** to follow a single app. Blue **↓** shows downloads and pink **↑** shows uploads.
 
-[Light theme](screenshots/light.png) · [Dark theme](screenshots/dark.png) · NetGreen 0.17.35 with sample traffic data
+[Light theme](screenshots/light.png) · [Dark theme](screenshots/dark.png) · NetGreen 0.17.36 with sample traffic data
+
+### Network pulse
+
+Open **Network pulse** in the sidebar and select **Regular only** to find apps that contact a server at steady intervals. In the example above, the first app exchanges data every 30 seconds. Hover over a peak in the lower chart to see how much it received and sent. One peak can include several requests. **Pause** freezes the view while monitoring continues.
 
 ### Website traffic
 
@@ -86,7 +98,8 @@ The extension estimates usage from the request and media sizes available to the 
 
 - **Traffic and reports** show usage by app, host, traffic type and country. Compare months, open a daily or weekly summary, export CSV files or set a data plan warning.
 - **Protection and network journal** let you manage inbound and outbound firewall rules, set temporary blocks, check files with Microsoft Defender and review first connections, file changes and outages.
-- **Network tools** show local devices, record sessions and test speed and latency.
+- **Network sessions** show traffic per app and server. Compare routes, check VPN connections, map Wi-Fi speeds with a phone and review activity while you were away.
+- **Network tools** show local devices and test speed and latency.
 - Open **Hardware resources** to see your PC name, CPU model, installed memory, drives and graphics card above the corresponding activity charts.
 - **System tray and settings** include a mini graph, energy saving, light and dark Glass themes and ZIP backups of settings, rules and optional history.
 
