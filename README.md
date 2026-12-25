@@ -1,4 +1,4 @@
-<h1 align="center"><img src="netgreen.png" width="48" height="48" alt="" align="absmiddle"> NetGreen</h1>
+<h1 align="center">NetGreen</h1>
 
 <p align="center">
   <strong>Сетевой монитор для Windows</strong><br>
@@ -13,26 +13,27 @@
   <a href="#other-languages">Ещё 7 языков</a>
 </p>
 
-![Монитор трафика NetGreen в тёмной теме «Стекло». Слева объёмы по приложениям, справа скорость за пять минут](screenshots/ru/hero.png)
+<a id="screenshots"></a>
 
-<p align="center"><sub>NetGreen 0.17.29 · Демонстрационные данные · <a href="#screenshots">Все скриншоты</a></sub></p>
+[![Светлая тема NetGreen. Слева расход трафика по приложениям, справа график приёма и отдачи за пять минут](screenshots/light.png)](screenshots/light.png)
+
+<p align="center"><sub>Светлая тема · NetGreen 0.17.35 · Демонстрационные данные</sub></p>
 
 ## Как найти причину скачка трафика
 
 Выделите мышью участок графика и нажмите **Подробнее**. NetGreen покажет программы, которые передавали данные в этот момент. Синяя стрелка **↓** обозначает приём, розовая **↑** — отдачу. Через **Фильтр** можно оставить на графике одно приложение.
 
+[![Тёмная тема NetGreen. Тот же график трафика за пять минут и список приложений](screenshots/dark.png)](screenshots/dark.png)
+
+<p align="center"><sub>Тёмная тема · Те же пять минут трафика</sub></p>
+
 ## Трафик сайтов
 
 Если больше всего трафика у браузера, откройте **Отчёты → Трафик сайтов**. Выберите браузер и нажмите **Открыть Chrome Web Store**. Установите **NetGreen Browser Traffic**, включите учёт в меню расширения и разрешите доступ к сайтам. Поддерживаются Google Chrome, Microsoft Edge и Яндекс Браузер.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ru/sites-dark.png">
-  <img src="screenshots/ru/sites.png" alt="Отчёт по сайтам. Выбран YouTube, справа показаны серверы видео, изображений и других ресурсов">
-</picture>
-
 Слева видны приём, отдача и число запросов. Справа — хосты выбранного сайта. Их трафик уже входит в итог слева. Например, объём видео с `googlevideo.com` не нужно прибавлять к YouTube второй раз.
 
-После закрытия браузера [сохранённые данные остаются в отчёте](screenshots/ru/sites-history.png). Когда вы снова откроете браузер с включённым расширением, NetGreen возобновит учёт прямо на этой вкладке. Значок глобуса рядом с часами показывает, есть ли у компьютера доступ к интернету.
+После закрытия браузера сохранённые данные остаются в отчёте. Когда вы снова откроете браузер с включённым расширением, NetGreen возобновит учёт прямо на этой вкладке. Значок глобуса рядом с часами показывает, есть ли у компьютера доступ к интернету.
 
 Расширение оценивает объём по данным, доступным браузеру. Windows отдельно измеряет общий трафик приложения, поэтому суммы могут различаться. История сайтов хранится на компьютере в зашифрованном виде за последние 30 дней.
 
@@ -48,7 +49,8 @@
 | Защита | Управлять входящими и исходящими правилами брандмауэра Windows, сохранять профили, временно блокировать соединения и проверять файлы через Microsoft Defender. |
 | Журнал сети | Найти первое подключение программы, изменение исполняемого файла или обрыв связи. Доступны поиск, календарь и переход от отметки на графике. |
 | Локальная сеть | Посмотреть устройства, IP- и MAC-адреса, включить автоматическое сканирование выбранной сети. |
-| Диагностика | Записать сетевой сеанс, измерить скорость и задержку, посмотреть нагрузку на процессор, память, диск и видеокарту. |
+| Диагностика | Записать сетевой сеанс, измерить скорость и задержку. |
+| [Аппаратные ресурсы](GUIDE.md#hardware) | Посмотреть нагрузку на процессор, память, диски и видеокарту. В заголовках графиков видны имя ПК и характеристики оборудования. |
 | Трей и внешний вид | Открыть мини-график, выбрать режим экономии, настроить тему, оттенок и прозрачность панелей. |
 | Резервная копия | Сохранить настройки и правила в ZIP. При желании добавить историю, журнал и сетевые сеансы. |
 
@@ -62,30 +64,13 @@
 
 Язык выбирается при первом запуске или в **Настройки → Общие → Язык интерфейса**. Доступны русский, английский, испанский, немецкий, французский, итальянский, португальский (Бразилия), японский и китайский (упрощённый).
 
-## Screenshots
-
-На снимках показана версия 0.17.29 с демонстрационными данными. Нажмите на изображение, чтобы открыть его в полном размере.
-
-| Расход по месяцам и программам | Правила входящих и исходящих соединений |
-| :---: | :---: |
-| [![Отчёты по трафику](screenshots/ru/reports.png)](screenshots/ru/reports.png) | [![Защита](screenshots/ru/firewall.png)](screenshots/ru/firewall.png) |
-| **Настройки темы «Стекло»** | **Версия и автоматическое обновление** |
-| [![Оформление и прозрачность](screenshots/ru/appearance.png)](screenshots/ru/appearance.png) | [![О программе](screenshots/ru/about.png)](screenshots/ru/about.png) |
-| **Тёмное стекло** | **История при закрытом браузере** |
-| [![Тёмная тема с лавандовым оттенком](screenshots/ru/appearance-dark.png)](screenshots/ru/appearance-dark.png) | [![Сохранённый отчёт по сайтам](screenshots/ru/sites-history.png)](screenshots/ru/sites-history.png) |
-
-[Монитор в светлой теме](screenshots/ru/light.png) · [Уведомление об изменении файла](screenshots/ru/tray-notification.png) · [Руководство со скриншотами](GUIDE.md)
-
 ## English
 
 **[Download NetGreen for Windows x64](https://github.com/ivevkz/NetGreen/releases/latest/download/NetGreen-Setup-x64.exe)** · [Release notes](https://github.com/ivevkz/NetGreen/releases/latest)
 
 NetGreen is a free network monitor for Windows. Drag across a spike on the chart and open **View details** to see which apps were transferring data. Use **Filter** to follow a single app. Blue **↓** shows downloads and pink **↑** shows uploads.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="screenshots/traffic.png">
-  <img src="screenshots/light.png" alt="NetGreen traffic monitor with a five-minute chart and per-app totals">
-</picture>
+[Light theme](screenshots/light.png) · [Dark theme](screenshots/dark.png) · NetGreen 0.17.35 with sample traffic data
 
 ### Website traffic
 
@@ -93,32 +78,16 @@ NetGreen is a free network monitor for Windows. Drag across a spike on the chart
 2. Open the Chrome Web Store from NetGreen and install **NetGreen Browser Traffic**. Choose **Start measuring** in the extension menu and grant website access.
 3. Reload a page, then select its domain in the report. The hosts on the right are already included in the website total. Filter by browser or see all browsers together.
 
-When you close your browser, [your saved report stays available](screenshots/sites-history.png). Reopen the browser with the extension enabled and the report resumes updating on the same tab. The globe next to the clock shows your computer’s internet connection status.
+When you close your browser, your saved report stays available. Reopen the browser with the extension enabled and the report resumes updating on the same tab. The globe next to the clock shows your computer’s internet connection status.
 
 The extension estimates usage from the request and media sizes available to the browser. Windows measures app traffic separately, so the totals can differ. NetGreen encrypts the last 30 days of site history on your computer. You can pause collection from the browser at any time.
-
-<details>
-<summary>Website report, firewall, monthly totals and settings · English screenshots</summary>
-
-![YouTube and its hosts in Website traffic](screenshots/sites.png)
-
-| Windows Firewall rules | Monthly usage by app |
-| :---: | :---: |
-| [![Protection](screenshots/firewall.png)](screenshots/firewall.png) | [![Reports](screenshots/reports.png)](screenshots/reports.png) |
-| **Glass theme settings** | **Automatic updates** |
-| [![Appearance](screenshots/appearance.png)](screenshots/appearance.png) | [![About](screenshots/about.png)](screenshots/about.png) |
-| **Dark glass** | **Site history with the browser closed** |
-| [![Dark glass with a lavender tint](screenshots/appearance-dark.png)](screenshots/appearance-dark.png) | [![Saved website report](screenshots/sites-history.png)](screenshots/sites-history.png) |
-
-[Save changes dialog](screenshots/confirm.png) · [File change notification](screenshots/tray-notification.png)
-
-</details>
 
 ### Features
 
 - **Traffic and reports** show usage by app, host, traffic type and country. Compare months, open a daily or weekly summary, export CSV files or set a data plan warning.
 - **Protection and network journal** let you manage inbound and outbound firewall rules, set temporary blocks, check files with Microsoft Defender and review first connections, file changes and outages.
-- **Network tools** show local devices, record sessions, test speed and latency, and show CPU, memory, disk and GPU activity.
+- **Network tools** show local devices, record sessions and test speed and latency.
+- Open **Hardware resources** to see your PC name, CPU model, installed memory, drives and graphics card above the corresponding activity charts.
 - **System tray and settings** include a mini graph, energy saving, light and dark Glass themes and ZIP backups of settings, rules and optional history.
 
 ### Installation and updates
