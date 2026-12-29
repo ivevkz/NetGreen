@@ -13,11 +13,13 @@
   <a href="#other-languages">Ещё 7 языков</a>
 </p>
 
+**Версия 0.17.37** точнее учитывает трафик в коротких сеансах и после объединения резервных копий. Автообновление ждёт окончания записи или замера Wi-Fi. [Все изменения](https://github.com/ivevkz/NetGreen/releases/tag/v0.17.37)
+
 <a id="screenshots"></a>
 
 [![Сетевой пульс в светлой теме. За десять минут программа обратилась к серверу 20 раз с интервалом 30 секунд](screenshots/light.png)](screenshots/light.png)
 
-<p align="center"><sub>Светлая тема · NetGreen 0.17.36 · Демонстрационные данные</sub></p>
+<p align="center"><sub>Светлая тема · Демонстрационные данные</sub></p>
 
 ## Какая программа выходит в сеть каждые 30 секунд?
 
@@ -78,7 +80,9 @@
 
 NetGreen is a free network monitor for Windows. Drag across a spike on the chart and open **View details** to see which apps were transferring data. Use **Filter** to follow a single app. Blue **↓** shows downloads and pink **↑** shows uploads.
 
-[Light theme](screenshots/light.png) · [Dark theme](screenshots/dark.png) · NetGreen 0.17.36 with sample traffic data
+[Light theme](screenshots/light.png) · [Dark theme](screenshots/dark.png) · Sample traffic data
+
+**Version 0.17.37** improves traffic accounting for short sessions and merged backups. Automatic updates wait for active recordings and Wi-Fi measurements. [Release notes](https://github.com/ivevkz/NetGreen/releases/tag/v0.17.37)
 
 ### Network pulse
 

@@ -46,6 +46,6 @@ Traffic statistics do not store full page URLs, request contents, passwords or c
 
 ## Retention and contact
 
-Choose how long to keep detailed history in General settings. Monthly reports are retained separately. To erase the local database and preferences, quit NetGreen from the tray and delete %LOCALAPPDATA%\NetScope. Exports, shared snapshots, Windows event logs and firewall rules are managed separately.
+Choose how long to keep detailed history in General settings. This also covers per-minute adapter statistics and app profile domains since last contact. Monthly reports are retained separately. To erase the local database and preferences, quit NetGreen from the tray and delete %LOCALAPPDATA%\NetScope. Exports, shared snapshots, Windows event logs and firewall rules are managed separately.
 
 Contact the author at https://github.com/ivevkz/NetGreen/issues. Issues are public. Remove keys, private paths and network addresses before attaching files.
